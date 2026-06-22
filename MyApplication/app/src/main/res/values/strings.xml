@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Task</string>
+    <string name="themes">Themes</string>
+    <string name="wallpaper">Wallpaper</string>
+    <string name="profile">Profile</string>
+    <string name="home">Home</string>
+    <string name="your_saved_themes_wallpapers">
+    Your saved themes &amp; wallpapers
+</string>
+    <string name="smooth_transitions_modern"><![CDATA[Smooth transitions & modern UI]]></string>
+    <string name="smooth_transitions_modern_ui_experiences"><![CDATA[Smooth transitions & modern UI experience]]></string>
+</resources>

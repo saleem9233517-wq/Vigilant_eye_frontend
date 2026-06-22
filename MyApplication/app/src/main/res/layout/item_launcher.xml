@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="20dp"
+    app:cardElevation="2dp">
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        tools:ignore="ExtraText">
+
+        <!-- Launcher Icon -->
+        <ImageView
+            android:id="@+id/imgLauncher"
+            android:layout_width="56dp"
+            android:layout_height="56dp"
+            android:src="@drawable/aero"
+            android:background="@drawable/icon_bg"
+            android:padding="12dp" />
+
+        <!-- Launcher Name -->
+        <TextView
+            android:id="@+id/txtName"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_toEndOf="@id/imgLauncher"
+            android:layout_marginStart="16dp"
+            android:text="Nova Launcher"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="#222222"/>
+
+        <!-- Rating -->
+        <TextView
+            android:id="@+id/txtRating"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtName"
+            android:layout_toEndOf="@id/imgLauncher"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:text="⭐ 4.8 • Top Rated"
+            android:textSize="14sp"
+            android:textColor="#666666"/>
+
+        <!-- Open Icon -->
+        <ImageView
+            android:id="@+id/imgOpen"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:layout_alignParentEnd="true"
+            android:layout_centerVertical="true"
+            android:background="@drawable/link"
+            android:src="@drawable/ic_open"/>
+
+    </RelativeLayout>
+
+</androidx.cardview.widget.CardView>

@@ -1,0 +1,23 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:title="Home"
+        android:icon="@drawable/home" />
+
+    <item
+        android:id="@+id/nav_launchers"
+        android:title="Themes"
+        android:icon="@drawable/themee" />
+
+    <item
+        android:id="@+id/nav_wallpaper"
+        android:title="Wallpaper"
+        android:icon="@drawable/wlapp" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:title="Setting"
+        android:icon="@drawable/profile" />
+
+</menu>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="10dp"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="5dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="#E2E8F0">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <!-- Activity -->
+        <TextView
+            android:id="@+id/txtActivity"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Activity"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:textColor="#0F172A"/>
+
+        <!-- Location -->
+        <TextView
+            android:id="@+id/txtLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Location"
+            android:textSize="14sp"
+            android:textColor="#475569"
+            android:paddingTop="4dp"/>
+
+        <!-- Section + Accuracy -->
+        <TextView
+            android:id="@+id/txtSection"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Section"
+            android:textSize="14sp"
+            android:textColor="#475569"
+            android:paddingTop="4dp"/>
+
+        <!-- 🔥 VIDEO (CLICK TO PLAY AREA) -->
+        <FrameLayout
+            android:layout_width="match_parent"
+            android:layout_height="200dp"
+            android:layout_marginTop="10dp">
+
+            <VideoView
+                android:id="@+id/videoView"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#000000"
+                android:visibility="gone"/>
+
+            <!-- Play hint overlay -->
+            <TextView
+                android:id="@+id/txtPlayHint"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="▶ Tap to Play"
+                android:textColor="#FFFFFF"
+                android:background="#80000000"
+                android:padding="6dp"
+                android:layout_gravity="center"
+                android:visibility="gone"/>
+        </FrameLayout>
+
+        <!-- Students Title -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Detected Students"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:textColor="#1E293B"
+            android:paddingTop="12dp"/>
+
+        <!-- Dynamic Students -->
+        <LinearLayout
+            android:id="@+id/studentContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingTop="6dp"/>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

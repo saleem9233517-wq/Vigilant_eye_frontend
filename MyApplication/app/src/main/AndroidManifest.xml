@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+    <!-- Wallpaper Permission -->
+    <uses-permission android:name="android.permission.SET_WALLPAPER" /> <!-- ✔ For Android 9 and below (Save to storage) -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" /> <!-- ✔ Optional (better media access) -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:requestLegacyExternalStorage="true"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.MyApplication"
+        tools:targetApi="29">
+        <activity
+            android:name=".AllThemesActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AllWallpapersActivity"
+            android:exported="false" /> <!-- Splash -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- Onboarding -->
+        <activity
+            android:name=".OnboardingActivity"
+            android:exported="false" /> <!-- Main -->
+
+        <activity
+            android:name=".AllThemesActivity"
+            android:exported="false"
+            tools:ignore="DuplicateActivity" />
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" /> <!-- Themes -->
+        <activity
+            android:name=".ThemesActivity"
+            android:exported="false" /> <!-- Top Launchers -->
+        <activity
+            android:name=".TopLaunchersActivity"
+            android:exported="false" /> <!-- Favorites -->
+        <activity
+            android:name=".FavoritesActivity"
+            android:exported="false" /> <!-- Wallpaper Preview -->
+        <activity
+            android:name=".WallpaperPreviewActivity"
+            android:exported="false" /> <!-- UCrop Activity -->
+        <activity
+            android:name="com.yalantis.ucrop.UCropActivity"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.AppCompat.Light.NoActionBar" /> <!-- FileProvider -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_paths" />
+        </provider>
+    </application>
+
+</manifest>
